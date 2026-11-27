@@ -1,0 +1,6 @@
+{
+  "name": "SmartShop",
+  "description": "Offline-capable retail POS, stock control, damaged & expired tracking, receipt generation, and daily/weekly/monthly shop reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

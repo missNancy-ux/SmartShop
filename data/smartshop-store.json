@@ -1,0 +1,419 @@
+{
+  "pins": {
+    "owner": {
+      "role": "owner",
+      "scryptSalt": "4ffce1eee077c32a550bf60ab6df4f93",
+      "scryptHash": "09125b6ba77550d25b596f6cc8331b2991c813147d8f100f0c13edc6db3894b360b19fccfc8eb590b90cffa95a18fd4ce8fe04a44d6e3791b15dec19f49d6393",
+      "offlineSalt": "48ed9021b97dfae70b5affb2e21f184d",
+      "offlineHash": "3c4a229b2aebe05424ded8fbf84b5c7cfbb9628f0b4e4dbf49942a54cd1b4673",
+      "updatedAt": "2026-11-26T08:54:04.487Z"
+    },
+    "cashier": {
+      "role": "cashier",
+      "scryptSalt": "2c956c2ed90d047ca380a39414c67e0f",
+      "scryptHash": "0de9c235037344ead8e41fcc2a4fe9f7249607df981c92dad88b260a72e9bdbe3ba93315a2fbc412d4230a88eeeb5d9323701fce7f1430a56004e99756e4a8d0",
+      "offlineSalt": "6fed65f4a42357453aef01227e6e290c",
+      "offlineHash": "c884620999375ebeed1a28bdce16ac125af766e32bfacd669d92c8be29ce0dfe",
+      "updatedAt": "2026-11-26T08:54:04.550Z"
+    }
+  },
+  "settings": {
+    "shopName": "SmartShop",
+    "currency": "$",
+    "taxRatePercent": 0,
+    "receiptFooter": "Thank you for shopping with us!",
+    "updatedAt": "2026-11-26T08:54:04.408Z"
+  },
+  "products": [
+    {
+      "id": "prod-rice-5kg",
+      "sku": "GR-101",
+      "name": "Jasmine Rice 5kg",
+      "category": "Grains & Staples",
+      "price": 12.5,
+      "costPrice": 9.2,
+      "stock": 26,
+      "lowStockThreshold": 8,
+      "expiryDate": "2027-07-24",
+      "updatedAt": "2026-11-26T09:55:09.839Z"
+    },
+    {
+      "id": "prod-oil-2l",
+      "sku": "GR-102",
+      "name": "Sunflower Oil 2L",
+      "category": "Grains & Staples",
+      "price": 6.8,
+      "costPrice": 4.9,
+      "stock": 18,
+      "lowStockThreshold": 6,
+      "expiryDate": "2027-05-25",
+      "updatedAt": "2026-11-26T09:55:09.840Z"
+    },
+    {
+      "id": "prod-milk-1l",
+      "sku": "DY-201",
+      "name": "Fresh Whole Milk 1L",
+      "category": "Dairy & Bakery",
+      "price": 2.2,
+      "costPrice": 1.5,
+      "stock": 14,
+      "lowStockThreshold": 8,
+      "expiryDate": "2026-11-30",
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    },
+    {
+      "id": "prod-bread-ww",
+      "sku": "DY-202",
+      "name": "Whole Wheat Bread",
+      "category": "Dairy & Bakery",
+      "price": 1.9,
+      "costPrice": 1.15,
+      "stock": 3,
+      "lowStockThreshold": 6,
+      "expiryDate": "2026-11-28",
+      "updatedAt": "2026-11-26T09:55:09.840Z"
+    },
+    {
+      "id": "prod-sugar-2kg",
+      "sku": "GR-105",
+      "name": "Pure Cane Sugar 2kg",
+      "category": "Grains & Staples",
+      "price": 3.4,
+      "costPrice": 2.35,
+      "stock": 34,
+      "lowStockThreshold": 10,
+      "expiryDate": "2027-11-26",
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    },
+    {
+      "id": "prod-water-500",
+      "sku": "BV-301",
+      "name": "Spring Water 500ml",
+      "category": "Beverages",
+      "price": 0.75,
+      "costPrice": 0.35,
+      "stock": 72,
+      "lowStockThreshold": 24,
+      "expiryDate": "2027-09-22",
+      "updatedAt": "2026-11-26T10:00:06.396Z"
+    },
+    {
+      "id": "prod-coffee-250",
+      "sku": "BV-304",
+      "name": "Roasted Coffee 250g",
+      "category": "Beverages",
+      "price": 5.5,
+      "costPrice": 3.6,
+      "stock": 16,
+      "lowStockThreshold": 5,
+      "expiryDate": "2027-05-05",
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    },
+    {
+      "id": "prod-juice-1l",
+      "sku": "BV-308",
+      "name": "Orange Juice 1L",
+      "category": "Beverages",
+      "price": 3.1,
+      "costPrice": 2,
+      "stock": 11,
+      "lowStockThreshold": 6,
+      "expiryDate": "2026-12-08",
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    },
+    {
+      "id": "prod-soap-pack",
+      "sku": "HM-401",
+      "name": "Bath Soap 3-Pack",
+      "category": "Household",
+      "price": 3.8,
+      "costPrice": 2.4,
+      "stock": 22,
+      "lowStockThreshold": 8,
+      "expiryDate": null,
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    },
+    {
+      "id": "prod-detergent-1kg",
+      "sku": "HM-402",
+      "name": "Laundry Powder 1kg",
+      "category": "Household",
+      "price": 4.5,
+      "costPrice": 2.9,
+      "stock": 15,
+      "lowStockThreshold": 6,
+      "expiryDate": null,
+      "updatedAt": "2026-11-26T08:54:04.408Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "sale-1795686909679-uvluq",
+      "receiptNumber": "SS-967975",
+      "createdAt": "2026-11-26T09:55:09.679Z",
+      "cashierRole": "cashier",
+      "cashierLabel": "Cashier",
+      "items": [
+        {
+          "productId": "prod-rice-5kg",
+          "name": "Jasmine Rice 5kg",
+          "sku": "GR-101",
+          "quantity": 2,
+          "unitPrice": 12.5,
+          "costPrice": 9.2,
+          "lineTotal": 25
+        },
+        {
+          "productId": "prod-oil-2l",
+          "name": "Sunflower Oil 2L",
+          "sku": "GR-102",
+          "quantity": 1,
+          "unitPrice": 6.8,
+          "costPrice": 4.9,
+          "lineTotal": 6.8
+        },
+        {
+          "productId": "prod-bread-ww",
+          "name": "Whole Wheat Bread",
+          "sku": "DY-202",
+          "quantity": 2,
+          "unitPrice": 1.9,
+          "costPrice": 1.15,
+          "lineTotal": 3.8
+        }
+      ],
+      "subtotal": 35.6,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 35.6,
+      "amountPaid": 35.6,
+      "changeDue": 0,
+      "paymentMethod": "cash",
+      "synced": true
+    },
+    {
+      "id": "sale-seed-1",
+      "receiptNumber": "SS-1001",
+      "createdAt": "2026-11-08T11:22:00.000Z",
+      "cashierRole": "cashier",
+      "cashierLabel": "Cashier",
+      "items": [
+        {
+          "productId": "prod-rice-5kg",
+          "name": "Jasmine Rice 5kg",
+          "sku": "GR-101",
+          "quantity": 2,
+          "unitPrice": 12.5,
+          "costPrice": 9.2,
+          "lineTotal": 25
+        },
+        {
+          "productId": "prod-oil-2l",
+          "name": "Sunflower Oil 2L",
+          "sku": "GR-102",
+          "quantity": 1,
+          "unitPrice": 6.8,
+          "costPrice": 4.9,
+          "lineTotal": 6.8
+        }
+      ],
+      "subtotal": 31.8,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 31.8,
+      "amountPaid": 35,
+      "changeDue": 3.2,
+      "paymentMethod": "cash",
+      "synced": true
+    },
+    {
+      "id": "sale-seed-2",
+      "receiptNumber": "SS-1002",
+      "createdAt": "2026-11-21T15:22:00.000Z",
+      "cashierRole": "cashier",
+      "cashierLabel": "Cashier",
+      "items": [
+        {
+          "productId": "prod-coffee-250",
+          "name": "Roasted Coffee 250g",
+          "sku": "BV-304",
+          "quantity": 2,
+          "unitPrice": 5.5,
+          "costPrice": 3.6,
+          "lineTotal": 11
+        },
+        {
+          "productId": "prod-milk-1l",
+          "name": "Fresh Whole Milk 1L",
+          "sku": "DY-201",
+          "quantity": 3,
+          "unitPrice": 2.2,
+          "costPrice": 1.5,
+          "lineTotal": 6.6
+        }
+      ],
+      "subtotal": 17.6,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 17.6,
+      "amountPaid": 17.6,
+      "changeDue": 0,
+      "paymentMethod": "chikwereti",
+      "synced": true
+    },
+    {
+      "id": "sale-seed-3",
+      "receiptNumber": "SS-1003",
+      "createdAt": "2026-11-24T16:22:00.000Z",
+      "cashierRole": "cashier",
+      "cashierLabel": "Cashier",
+      "items": [
+        {
+          "productId": "prod-detergent-1kg",
+          "name": "Laundry Powder 1kg",
+          "sku": "HM-402",
+          "quantity": 2,
+          "unitPrice": 4.5,
+          "costPrice": 2.9,
+          "lineTotal": 9
+        },
+        {
+          "productId": "prod-sugar-2kg",
+          "name": "Pure Cane Sugar 2kg",
+          "sku": "GR-105",
+          "quantity": 2,
+          "unitPrice": 3.4,
+          "costPrice": 2.35,
+          "lineTotal": 6.8
+        },
+        {
+          "productId": "prod-water-500",
+          "name": "Spring Water 500ml",
+          "sku": "BV-301",
+          "quantity": 6,
+          "unitPrice": 0.75,
+          "costPrice": 0.35,
+          "lineTotal": 4.5
+        }
+      ],
+      "subtotal": 20.3,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 20.3,
+      "amountPaid": 25,
+      "changeDue": 4.7,
+      "paymentMethod": "cash",
+      "synced": true
+    },
+    {
+      "id": "sale-seed-4",
+      "receiptNumber": "SS-1004",
+      "createdAt": "2026-11-26T06:54:04.409Z",
+      "cashierRole": "cashier",
+      "cashierLabel": "Cashier",
+      "items": [
+        {
+          "productId": "prod-rice-5kg",
+          "name": "Jasmine Rice 5kg",
+          "sku": "GR-101",
+          "quantity": 1,
+          "unitPrice": 12.5,
+          "costPrice": 9.2,
+          "lineTotal": 12.5
+        },
+        {
+          "productId": "prod-bread-ww",
+          "name": "Whole Wheat Bread",
+          "sku": "DY-202",
+          "quantity": 2,
+          "unitPrice": 1.9,
+          "costPrice": 1.15,
+          "lineTotal": 3.8
+        },
+        {
+          "productId": "prod-juice-1l",
+          "name": "Orange Juice 1L",
+          "sku": "BV-308",
+          "quantity": 1,
+          "unitPrice": 3.1,
+          "costPrice": 2,
+          "lineTotal": 3.1
+        }
+      ],
+      "subtotal": 19.4,
+      "taxAmount": 0,
+      "discountAmount": 0,
+      "total": 19.4,
+      "amountPaid": 20,
+      "changeDue": 0.6,
+      "paymentMethod": "cash",
+      "synced": true
+    }
+  ],
+  "damagedExpired": [
+    {
+      "id": "dmg-seed-1",
+      "productId": "prod-milk-1l",
+      "productName": "Fresh Whole Milk 1L",
+      "sku": "DY-201",
+      "quantity": 2,
+      "reason": "expired",
+      "unitCost": 1.5,
+      "lossValue": 3,
+      "expiryDate": "2026-11-25",
+      "note": "Morning shelf check — past sell-by date",
+      "loggedByRole": "cashier",
+      "loggedByLabel": "Cashier",
+      "createdAt": "2026-11-26T05:54:04.409Z",
+      "deductedFromStock": true,
+      "synced": true
+    }
+  ],
+  "activityLog": [
+    {
+      "id": "act-4fdf4392-4f78-49bb-883f-742712c4e238",
+      "type": "sale",
+      "actorRole": "cashier",
+      "actorLabel": "Cashier",
+      "summary": "Sale SS-967975 completed",
+      "detail": "5 items · Cash",
+      "amount": 35.6,
+      "refId": "sale-1795686909679-uvluq",
+      "createdAt": "2026-11-26T09:55:09.679Z"
+    },
+    {
+      "id": "act-seed-4",
+      "type": "sale",
+      "actorRole": "cashier",
+      "actorLabel": "Cashier",
+      "summary": "Sale SS-1004 completed",
+      "detail": "3 line items · Cash payment",
+      "amount": 19.4,
+      "refId": "sale-seed-4",
+      "createdAt": "2026-11-26T06:54:04.409Z"
+    },
+    {
+      "id": "act-seed-dmg",
+      "type": "damaged_expired",
+      "actorRole": "cashier",
+      "actorLabel": "Cashier",
+      "summary": "Expired write-off: Fresh Whole Milk 1L (x2)",
+      "detail": "Morning shelf check — past sell-by date",
+      "amount": 3,
+      "refId": "dmg-seed-1",
+      "createdAt": "2026-11-26T05:54:04.409Z"
+    },
+    {
+      "id": "act-seed-3",
+      "type": "sale",
+      "actorRole": "cashier",
+      "actorLabel": "Cashier",
+      "summary": "Sale SS-1003 completed",
+      "detail": "3 line items · Cash payment",
+      "amount": 20.3,
+      "refId": "sale-seed-3",
+      "createdAt": "2026-11-24T16:22:00.000Z"
+    }
+  ],
+  "receiptCounter": 1006
+}
